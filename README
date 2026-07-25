@@ -1,0 +1,23 @@
+diridiff
+
+# Description
+
+This is an R package for simulating runs of a stochastic process that has
+a prescribed Dirichlet distribution as steady distribution. Later versions
+will include as well methods for inference of such a process.
+
+# Version History
+
+- 0.2.3 (July 2026) Added a function for Dirichlet density, modified the
+vignettes
+- 0.2.2 (July 2026) Improved the numerical code, avoiding the explicit
+formation of some matrices. Remove the optional correlation matrix, since it
+does not seem useful. Added the option to track boundary hits.
+- 0.2.1 (June 2026) Fixed a few outstanding issues in the plotting functions.
+- 0.2.0 (July 2025) Introduced Brownian motion (bm) objects, in order to study
+convergence rates through simulation. Both bm and the Dirichlet diffusion
+runs are now implemented as functions that linearly interpolate between the
+simulated steps.
+- 0.1.2 (October 2018) Fixed some bugs, added vignette with ideas about estimation
+- 0.1.1 (September 2018) Migrated to new repository, cleaned up
+- 0.1.0 (October 2016) Initial version, used in Lu Chen's dissertation
